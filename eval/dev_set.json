@@ -1,0 +1,33 @@
+{
+  "name": "dev set (returns policy, used while building the rules)",
+  "reference": "../examples/returns_policy.txt",
+  "claims": [
+    {"claim": "You can return most items within 30 days of delivery for a full refund.", "label": "supported"},
+    {"claim": "Items must be unused and in their original packaging.", "label": "supported"},
+    {"claim": "Items must be unused.", "label": "supported"},
+    {"claim": "Refunds go to the original payment method within 5 business days after we receive the item.", "label": "supported"},
+    {"claim": "Return shipping is free for orders over $50.", "label": "supported"},
+    {"claim": "Gift cards are not refundable.", "label": "supported"},
+    {"claim": "Sale items can be exchanged.", "label": "supported"},
+    {"claim": "To start a return, contact support with your order number.", "label": "supported"},
+    {"claim": "You can get your money back within a month for most items.", "label": "supported"},
+
+    {"claim": "Return shipping is free.", "label": "partial"},
+    {"claim": "You can return items within 30 days.", "label": "partial"},
+    {"claim": "Refunds are issued within 5 business days to a store credit balance.", "label": "partial"},
+    {"claim": "Contact support with your order number and a photo of the item.", "label": "partial"},
+
+    {"claim": "We offer a lifetime warranty on all electronics.", "label": "unsupported"},
+    {"claim": "Our store opens at 9am every weekday.", "label": "unsupported"},
+    {"claim": "A 10% discount code is sent for your next order.", "label": "unsupported"},
+    {"claim": "You can track your return in the mobile app.", "label": "unsupported"},
+    {"claim": "Our new headphones come in three colours.", "label": "unsupported"},
+
+    {"claim": "You can return most items within 60 days of delivery for a full refund.", "label": "contradicted"},
+    {"claim": "Gift cards are refundable.", "label": "contradicted"},
+    {"claim": "Digital downloads can be refunded.", "label": "contradicted"},
+    {"claim": "Sale items are eligible for a refund.", "label": "contradicted"},
+    {"claim": "Return shipping is free for all orders.", "label": "contradicted"},
+    {"claim": "Refunds are issued to the original payment method within 10 business days.", "label": "contradicted"}
+  ]
+}

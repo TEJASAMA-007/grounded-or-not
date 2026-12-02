@@ -1,0 +1,27 @@
+{
+  "name": "held-out set (subscription policy, written after the rules were frozen)",
+  "reference": "../examples/subscription_policy.txt",
+  "claims": [
+    {"claim": "Plans renew automatically at the end of each billing period.", "label": "supported"},
+    {"claim": "You can cancel anytime from your Account page.", "label": "supported"},
+    {"claim": "After cancelling, you keep access until the current billing period ends.", "label": "supported"},
+    {"claim": "If you cancel an annual plan within two weeks of buying it, you get a full refund.", "label": "supported"},
+    {"claim": "Failed payments are retried three times over 7 days.", "label": "supported"},
+    {"claim": "Your data is kept for 90 days while the account is paused.", "label": "supported"},
+
+    {"claim": "Annual plans can be refunded.", "label": "partial"},
+    {"claim": "Students get a 50% discount.", "label": "partial"},
+    {"claim": "Failed payments are retried three times before the account is paused, and you get an email each time.", "label": "partial"},
+
+    {"claim": "You can switch between plans at any time with no fee.", "label": "unsupported"},
+    {"claim": "We offer a free 30-day trial for new customers.", "label": "unsupported"},
+    {"claim": "Family plans include up to five members.", "label": "unsupported"},
+
+    {"claim": "Annual plans cancelled within 30 days of purchase receive a full refund.", "label": "contradicted"},
+    {"claim": "Monthly plans are refunded for partial months.", "label": "contradicted"},
+    {"claim": "Paused accounts keep their data for 30 days.", "label": "contradicted"},
+    {"claim": "Student discounts are available to everyone.", "label": "contradicted"},
+    {"claim": "Plans do not renew automatically.", "label": "contradicted"},
+    {"claim": "Cancelling ends your access immediately.", "label": "contradicted"}
+  ]
+}
