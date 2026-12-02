@@ -1,0 +1,34 @@
+[
+  {
+    "name": "supported",
+    "answer": "You can return most items within 30 days of delivery for a full refund. The refund goes back to your original payment method within 5 business days after we receive the item.",
+    "expected": ["supported", "supported"]
+  },
+  {
+    "name": "unsupported",
+    "answer": "We offer a lifetime warranty on all electronics. Our store opens at 9am every weekday.",
+    "expected": ["unsupported", "unsupported"]
+  },
+  {
+    "name": "in_between",
+    "answer": "Return shipping is free for orders over $50. Refunds are issued to the original payment method within 5 business days, plus a 10% discount code for your next order.",
+    "expected": ["supported", "partial"]
+  },
+  {
+    "name": "contradicts",
+    "answer": "You can return most items within 60 days of delivery for a full refund. Gift cards are refundable.",
+    "expected": ["contradicted", "contradicted"]
+  },
+  {
+    "name": "off_topic",
+    "answer": "Our new headphones come in three colours.",
+    "expected": ["unsupported"]
+  },
+  {
+    "name": "missing_required_fact",
+    "answer": "You can return most items within 30 days of delivery for a full refund.",
+    "required_facts": ["items must be unused and in original packaging"],
+    "expected": ["supported"],
+    "expected_missing": ["items must be unused and in original packaging"]
+  }
+]
